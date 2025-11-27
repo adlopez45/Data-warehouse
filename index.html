@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de Inteligencia de Negocios | Manual Eclipse BIRT</title>
+    <style>
+        /* Estilos Generales */
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-bg: #ecf0f1;
+            --text-color: #333;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            background-color: #f4f7f6;
+        }
+
+        /* Encabezado */
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 2rem 0;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            font-style: italic;
+            opacity: 0.8;
+        }
+
+        /* Navegación */
+        nav {
+            background-color: #34495e;
+            padding: 10px 0;
+            text-align: center;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        nav a:hover {
+            color: var(--secondary-color);
+        }
+
+        /* Contenedor Principal */
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            background: var(--white);
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        /* Artículos del Blog */
+        article h2 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        article h3 {
+            color: var(--secondary-color);
+            margin-top: 25px;
+        }
+
+        article p, article li {
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        /* Listas y Cajas */
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+
+        .highlight-box {
+            background-color: var(--light-bg);
+            border-left: 5px solid var(--secondary-color);
+            padding: 15px;
+            margin: 20px 0;
+            font-style: italic;
+        }
+
+        .code-block {
+            background-color: #2d3436;
+            color: #dfe6e9;
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Courier New', Courier, monospace;
+            margin: 15px 0;
+        }
+
+        /* Imágenes */
+        .blog-image {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin: 20px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            border: 1px solid #ddd;
+        }
+
+        .img-caption {
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: -15px;
+            margin-bottom: 25px;
+            font-style: italic;
+        }
+
+        /* Glosario */
+        dl {
+            display: grid;
+            grid-template-columns: max-content auto;
+            gap: 10px 20px;
+        }
+
+        dt {
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+
+        dd {
+            margin: 0;
+        }
+
+        /* Pie de página */
+        footer {
+            background-color: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px;
+                width: 90%;
+            }
+            
+            header h1 {
+                font-size: 2rem;
+            }
+            
+            dl {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Blog de Data warehouse</h1>
+        <p>Explorando Eclipse BIRT</p>
+    </header>
+
+    <nav>
+        <a href="#">Inicio</a>
+    </nav>
+
+    <div class="container">
+
+        <article>
+            <div class="post-meta">
+                <span>Autor:Allison Lopez</span>
+            </div>
+            
+            <h1 style="color: var(--primary-color); font-size: 2.2rem; text-align: center; margin-bottom: 40px;">Manual de Usuario: Eclipse BIRT Project</h1>
+
+
+            <div class="highlight-box">
+                <strong>Presentación:</strong><br>
+                Bienvenidos a esta entrada donde se explorará a fondo <strong>Eclipse BIRT</strong>, una herramienta esencial para desarrolladores y analistas que buscan integrar reportes avanzados en aplicaciones Java. Este manual servirá como una breve guía práctica para entender desde su instalación hasta la generación de informes.
+            </div>
+
+            <!-- Introducción -->
+            <h2>1. Introducción</h2>
+            <p>
+                En el ecosistema actual de los negocios, la capacidad de transformar datos brutos en información visual y procesable es crítica. Eclipse BIRT (<em>Business Intelligence and Reporting Tools</em>) emerge como una solución de código abierto robusta, basada en la plataforma Eclipse, diseñada para satisfacer esta necesidad.
+            </p>
+            <p>
+                El propósito de este manual es desglosar la arquitectura, funcionalidades y uso de BIRT, permitiendo al usuario comprender cómo esta herramienta extrae datos de diversas fuentes, aplica lógica de negocio y presenta resultados visuales que apoyan la toma de decisiones estratégicas en las organizaciones.
+            </p>
+
+            <!-- Desarrollo de la Actividad -->
+            <h2>2. Manual de Usuario Eclipse BIRT</h2>
+
+            <h3>2.1. Descripción de la Herramienta</h3>
+            <p>
+                Eclipse BIRT es un sistema de generación de informes e inteligencia comercial de código abierto impulsado inicialmente por Actuate, IBM e Innovent Solutions. Se distribuye bajo la licencia <strong>Eclipse Public License (EPL)</strong>, lo que permite su uso libre. Su núcleo se basa en la tecnología Java/Jakarta EE, lo que la hace ideal para integrarse en aplicaciones web y de escritorio empresariales.
+            </p>
+
+            <h3>2.2. Funcionalidades Principales</h3>
+            <p>BIRT no es solo un generador de PDFs; es una suite completa que ofrece:</p>
+            <ul>
+                <li><strong>Análisis Visual y Predictivo:</strong> Capacidad para crear visualizaciones gráficas y realizar análisis predictivos sobre los datos.</li>
+                <li><strong>Integración de Datos:</strong> Permite extraer y combinar información de múltiples fuentes dispares en un solo lugar.</li>
+                <li><strong>Personalización:</strong> Los usuarios pueden disponer los datos a su gusto y crear informes a medida.</li>
+                <li><strong>Gestión de Metadatos:</strong> Facilita la administración de la información estructural de los datos.</li>
+                <li><strong>Colaboración:</strong> Incluye paneles de comunicación y opciones para compartir informes publicados.</li>
+            </ul>
+
+            <h3>2.3. Requisitos y Configuración</h3>
+            <p>Para poner en marcha BIRT, es necesario comprender su arquitectura tecnológica:</p>
+            <ul>
+                <li><strong>Entorno Base:</strong> Requiere un entorno Java/Jakarta EE.</li>
+                <li><strong>Diseñador de Informes (BIRT Designer):</strong>
+                    <ul>
+                        <li>Puede instalarse como un <em>plugin</em> dentro de un IDE Eclipse existente.</li>
+                        <li>Disponible también como aplicación independiente RCP (<em>Rich Client Platform</em>).</li>
+                    </ul>
+                </li>
+                <li><strong>Visor BIRT (Viewer):</strong>
+                    <ul>
+                        <li>Utiliza un servidor <strong>Apache Tomcat</strong> para previsualizar informes.</li>
+                        <li>Disponible como aplicación Java EE independiente compatible con servidores JSP.</li>
+                    </ul>
+                </li>
+                <li><strong>Motor de Gráficos:</strong> Componente integrado (CE API) para renderizar visualizaciones.</li>
+            </ul>
+
+            <h3>2.4. Uso de la Herramienta: Estructura de un Informe</h3>
+            <p>Un informe en BIRT se construye sobre cuatro pilares fundamentales:</p>
+            <ol>
+                <li><strong>Datos (ODA):</strong> Utiliza el marco <em>Open Data Access</em>. Permite conectar fuentes como bases de datos SQL, servicios web, XML, objetos Java y archivos planos. Es posible realizar uniones internas y externas entre estas fuentes.</li>
+                <li><strong>Transformación:</strong> Antes de mostrarse, los datos pueden ser filtrados, agrupados, ordenados y resumidos (sumas, promedios, porcentajes).</li>
+                <li><strong>Lógica Comercial:</strong> Se puede inyectar código <strong>Java</strong> o scripts en <strong>JavaScript</strong> para procesar datos complejos automáticamente.</li>
+                <li><strong>Presentación:</strong> Definición visual final mediante tablas, gráficos, texto y etiquetas.</li>
+            </ol>
+
+            <h3>2.5. Tipos de Informes y Formatos</h3>
+            <p>BIRT es versátil en sus salidas. Los informes se diseñan una vez y pueden exportarse a múltiples formatos:</p>
+            <ul>
+                <li><strong>Web:</strong> HTML, HTML paginado.</li>
+                <li><strong>Documentos:</strong> PDF, Microsoft Word (DOC), Microsoft PowerPoint (PPT).</li>
+                <li><strong>Datos:</strong> Microsoft Excel (XLS), CSV (valores separados por comas).</li>
+                <li><strong>Impresión:</strong> Postscript.</li>
+            </ul>
+
+            <div class="highlight-box">
+                <!-- Sección Ampliada y Mejorada -->
+                <h3 style="margin-top:0; color: var(--primary-color);">2.6. Cómo Generar Informes: Paso a Paso</h3>
+                <p>
+                    El proceso de generación de un informe en Eclipse BIRT es sistemático y modular. A continuación, detallamos el flujo técnico desde la concepción del diseño hasta la visualización final por parte del usuario.
+                </p>
+
+                <!-- Imagen del Flujo de Trabajo -->
+                <img src="Flujodetrabajo.png" alt="Diagrama de Flujo BIRT" class="blog-image">
+                <p class="img-caption">Figura 2. Arquitectura de generación de informes en BIRT.</p>
+
+                <h4>Fase 1: Diseño del Informe (BIRT Report Designer)</h4>
+                <p>
+                    Todo comienza en el entorno de desarrollo (Eclipse). Aquí, el desarrollador utiliza la interfaz visual para arrastrar y soltar componentes (tablas, gráficas, etiquetas).
+                </p>
+                <ul>
+                    <li>El resultado de esta fase es un archivo con extensión <code>.rptdesign</code>.</li>
+                    <li>Internamente, este archivo es puro <strong>XML abierto</strong>, lo que facilita su versionado y lectura.</li>
+                </ul>
+
+                <h4>Fase 2: Procesamiento del Diseño (API DE)</h4>
+                <p>
+                    Una vez creado el archivo, entra en juego el <strong>Motor de Diseño</strong>. Utilizando la <em>Design Engine API (API DE)</em>, BIRT interpreta la estructura XML. Este motor es capaz de crear o modificar diseños dinámicamente antes de que se ejecuten.
+                </p>
+
+                <h4>Fase 3: Ejecución y Renderizado (API RE)</h4>
+                <p>
+                    Esta es la fase crítica donde ocurre la "magia". El <strong>Motor de Informes</strong>, mediante la <em>Report Engine API (API RE)</em>, realiza dos tareas vitales:
+                </p>
+                <ol>
+                    <li><strong>Fusión de Datos:</strong> Conecta con las fuentes de datos configuradas (vía ODA) y extrae la información en tiempo real.</li>
+                    <li><strong>Aplicación de Lógica:</strong> Ejecuta los scripts (JavaScript/Java) para transformar datos, calcular totales o aplicar formatos condicionales.</li>
+                </ol>
+                <p>
+                    El motor combina el diseño (Fase 1) con los datos vivos para producir el documento de salida.
+                </p>
+
+                <h4>Fase 4: Visualización (BIRT Viewer)</h4>
+                <p>
+                    Finalmente, el informe generado se entrega al usuario. Esto se logra mediante el <strong>BIRT Viewer</strong>, que es una aplicación web J2EE que corre usualmente sobre un servidor <strong>Apache Tomcat</strong>.
+                </p>
+                
+                <ul>
+                    <li>El visor permite navegar por las páginas, imprimir y exportar a formatos como PDF o Excel.</li>
+                    <li>Puede integrarse dentro de cualquier aplicación web Java existente.</li>
+                </ul>
+            </div>
+
+            <h3>2.7. Glosario Técnico</h3>
+            <dl>
+                <dt>EPL:</dt>
+                <dd><em>Eclipse Public License</em>. Licencia de código abierto utilizada por el proyecto BIRT.</dd>
+                
+                <dt>ODA:</dt>
+                <dd><em>Open Data Access</em>. Marco de trabajo de BIRT para conectar y gestionar diversas fuentes de datos.</dd>
+                
+                <dt>RCP:</dt>
+                <dd><em>Rich Client Platform</em>. Plataforma que permite ejecutar el diseñador BIRT como aplicación de escritorio independiente.</dd>
+                
+                <dt>API DE:</dt>
+                <dd><em>Design Engine API</em>. Interfaz para la creación y manipulación de la estructura del informe.</dd>
+
+                <dt>XML:</dt>
+                <dd>Lenguaje de marcado en el que se almacenan los diseños de los informes de BIRT.</dd>
+            </dl>
+
+            <!-- Conclusiones -->
+            <h2>3. Conclusiones</h2>
+            <p>
+                Tras el análisis realizado, podemos concluir que <strong>Eclipse BIRT Project</strong> es una herramienta indispensable para organizaciones que basan su arquitectura en Java. Su capacidad para unificar fuentes de datos heterogéneas (gracias a ODA) y su flexibilidad de visualización la convierten en un aliado estratégico para la inteligencia de negocios. Al ser de código abierto, reduce barreras de entrada por costos, aunque requiere un perfil técnico para su implementación y configuración óptima.
+            </p>
+
+            <!-- Bibliografía -->
+            <h2>4. Bibliografía</h2>
+            <ul style="list-style-type: none; padding-left: 0;">
+                <li style="margin-bottom: 10px;">
+                    Eclipse Foundation. (2022). <em>Eclipse BIRT™ (Business Intelligence and Reporting Tools)</em>. Recuperado el 23 de mayo de 2022, de https://projects.eclipse.org/projects/technology.birt
+                </li>
+                <li style="margin-bottom: 10px;">
+                    Universidad Católica de Colombia. (s.f.). <em>Unidad 5 - Data Warehouse: Herramientas de Implementación</em>. [Archivo PDF].
+                </li>
+                <li style="margin-bottom: 10px;">
+                    TIBCO Jaspersoft®. (2022). <em>Reporting and embedded business intelligence software</em>. Recuperado el 21 de mayo de 2022, de https://www.jaspersoft.com/
+                </li>
+            </ul>
+
+        </article>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Blog de Analítica y BI - Actividad Académica</p>
+    </footer>
+
+</body>
+</html>
